@@ -15,8 +15,9 @@ HTML/CSS/JS puro**, servida por Nginx: sin framework, sin build y sin backend.
 - **Sitio principal (`frontend/index.html`)**
   - Presentación de trabajo, servicios y proyectos destacados para clientes.
   - Experiencia con Aytencargo, Plásticos Plasa de Guadalajara y Continental.
-  - Proyectos: Aytencargo, Home Hub / Room Automation, BlueLock Stats,
-    HMI Máquina Ma1, ROCASA, QRP y soluciones para Plásticos Plasa de Guadalajara.
+  - Proyectos destacados: Aytencargo, Home Hub / Room Automation,
+    HMI Máquina Ma1 y soluciones para Plásticos Plasa de Guadalajara.
+  - Proyectos secundarios: BlueLock Stats, QRP y sistemas embebidos.
   - Contacto: WhatsApp/teléfono `3328923965`, correo `lro.lomeli@gmail.com`.
 
 - **Tarjeta de presentación (`frontend/tarjeta/`)**
@@ -45,6 +46,8 @@ frontend/
     index.html
     styles.css
     app.js
+  img/projects/
+    aytencargo.webp       # captura del sitio de Aytencargo
   tarjeta/
     index.html            # tarjeta de presentación
     styles.css

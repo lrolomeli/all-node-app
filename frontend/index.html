@@ -28,7 +28,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=1" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -256,153 +256,152 @@
                 </div>
               </div>
 
-              <div class="project-featured-panel" aria-hidden="true">
-                <div class="mini-app-stack">
-                  <span class="mini-app mini-app--wallet">Wallet</span>
-                  <span class="mini-app mini-app--catalog">Catálogo</span>
-                  <span class="mini-app mini-app--store">Store + Delivery</span>
-                  <span class="mini-app mini-app--rest">Restaurante</span>
+              <div class="project-featured-panel" aria-label="Vista del sitio de Aytencargo">
+                <div class="browser-frame">
+                  <div class="browser-bar">
+                    <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="browser-url">aytencargo.com</span>
+                  </div>
+                  <img
+                    src="./img/projects/aytencargo.webp"
+                    alt="Sitio de Aytencargo con el mensaje Todo tu negocio en un solo lugar"
+                    width="1280"
+                    height="800"
+                    loading="lazy"
+                  />
                 </div>
-                <div class="mini-account">
-                  <span class="mini-avatar">LR</span>
-                  <div>
-                    <strong>Un negocio</strong>
-                    <small>Acceso centralizado</small>
+                <div class="featured-stack">
+                  <span><i></i>Wallet</span>
+                  <span><i></i>Catálogo</span>
+                  <span><i></i>Store + Delivery</span>
+                  <span><i></i>Restaurante</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--visual reveal" style="--reveal-delay:80ms">
+              <div class="project-visual project-visual--home" aria-hidden="true">
+                <div class="mock-top">
+                  <span>casa_luisrlp</span>
+                  <span class="mock-live">en línea</span>
+                </div>
+                <div class="home-grid">
+                  <div class="home-climate">
+                    <small>Cuarto</small>
+                    <strong>23.5°</strong>
+                    <span>54% humedad</span>
+                  </div>
+                  <div class="home-side">
+                    <div class="home-device"><span>Luz principal</span><i></i></div>
+                    <div class="home-device"><span>Aire acondicionado</span><i></i></div>
+                    <div class="home-device"><span>Sensor de puerta</span><i class="is-off"></i></div>
+                  </div>
+                </div>
+                <div class="mock-chips"><span>ESP32</span><span>MQTT</span><span>Zigbee</span></div>
+              </div>
+              <div class="project-content">
+                <div class="project-topline">
+                  <span class="project-number">02</span>
+                  <span class="project-category">IoT residencial</span>
+                </div>
+                <h3>Home Hub / Room Automation</h3>
+                <p class="project-subtitle">Domótica conectada de punta a punta.</p>
+                <p class="project-text">
+                  Hub unificado para controlar clima, relés Zigbee y sensores desde una PWA.
+                  Integra hardware ESP32, MQTT, Zigbee2MQTT, API en tiempo real y
+                  automatizaciones configurables.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row">
+                    <span>Express</span><span>React</span><span>WebSockets</span>
+                  </div>
+                  <a class="project-link" href="https://github.com/lrolomeli/room-automation" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--visual reveal" style="--reveal-delay:140ms">
+              <div class="project-visual project-visual--hmi" aria-hidden="true">
+                <div class="hmi-window">
+                  <div class="hmi-top">
+                    <span>HMI Ma1</span>
+                    <span class="mock-live">Auto</span>
+                  </div>
+                  <div class="hmi-tabs">
+                    <span class="is-active">Operación</span>
+                    <span>Servo</span>
+                    <span>Alarmas</span>
+                    <span>Config</span>
+                  </div>
+                  <div class="hmi-grid">
+                    <div><small>Estado</small><strong>Listo</strong></div>
+                    <div><small>Servo</small><strong>0.0 mm</strong></div>
+                    <div><small>Rama alambre</small><strong>02</strong></div>
+                    <div><small>Rama pinza</small><strong>01</strong></div>
+                  </div>
+                  <div class="hmi-bars"><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-topline">
+                  <span class="project-number">03</span>
+                  <span class="project-category">HMI industrial</span>
+                </div>
+                <h3>HMI Máquina Ma1</h3>
+                <p class="project-subtitle">Interfaz industrial PLC-agnóstica para una cepilladora.</p>
+                <p class="project-text">
+                  HMI en Python y PySide6 que se comunica por Modbus TCP con un PLC Kinco.
+                  El mapeo de variables vive en perfiles JSON, con polling diferenciado,
+                  reconexión automática y control de servo y ramas de la máquina.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row">
+                    <span>Python</span><span>PySide6</span><span>Modbus TCP</span><span>PLC</span>
+                  </div>
+                  <a class="project-link" href="https://github.com/lrolomeli/mascara-brush-machine-foss" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-card--visual reveal" style="--reveal-delay:200ms">
+              <div class="project-visual project-visual--plasa" aria-hidden="true">
+                <div class="plasa-window">
+                  <div class="plasa-head">
+                    <span class="plasa-mark">PPG</span>
+                    <span>Intranet · Plásticos Plasa</span>
+                  </div>
+                  <div class="plasa-tiles">
+                    <span>Manuales</span>
+                    <span>Esquemas</span>
+                    <span>Procedimientos</span>
+                    <span>Señalización</span>
+                    <span>Accesos</span>
+                    <span>Operación</span>
                   </div>
                 </div>
               </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:80ms">
-              <div class="project-topline">
-                <span class="project-number">02</span>
-                <span class="project-category">IoT residencial</span>
-              </div>
-              <h3>Home Hub / Room Automation</h3>
-              <p class="project-subtitle">Domótica conectada de punta a punta.</p>
-              <p class="project-text">
-                Hub unificado para controlar clima, relés Zigbee y sensores desde una PWA.
-                El sistema integra hardware ESP32, MQTT, Zigbee2MQTT, API en tiempo real y
-                automatizaciones configurables.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>ESP32</span><span>MQTT</span><span>Zigbee2MQTT</span><span>Express</span><span>React</span><span>WebSockets</span>
+              <div class="project-content">
+                <div class="project-topline">
+                  <span class="project-number">04</span>
+                  <span class="project-category">Software industrial</span>
                 </div>
-                <a class="project-link" href="https://github.com/lrolomeli/room-automation" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:140ms">
-              <div class="project-topline">
-                <span class="project-number">03</span>
-                <span class="project-category">Deportes en tiempo real</span>
-              </div>
-              <h3>BlueLock Stats</h3>
-              <p class="project-subtitle">Estadísticas de fútbol 7, compartidas al instante.</p>
-              <p class="project-text">
-                Aplicación mobile-first para registrar y evaluar partidos desde la cancha.
-                Varias personas editan las mismas estadísticas por WebSocket, con
-                formación, historial, gráficas y comparativas por jugador.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>Next.js</span><span>TypeScript</span><span>Socket.io</span><span>PostgreSQL</span><span>Prisma</span>
-                </div>
-                <a class="project-link" href="https://github.com/lrolomeli/futbol-stats" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:200ms">
-              <div class="project-topline">
-                <span class="project-number">04</span>
-                <span class="project-category">HMI industrial</span>
-              </div>
-              <h3>HMI Máquina Ma1</h3>
-              <p class="project-subtitle">Interfaz industrial PLC-agnóstica para una cepilladora.</p>
-              <p class="project-text">
-                HMI en Python y PySide6 que se comunica por Modbus TCP con un PLC Kinco.
-                El mapeo de variables vive en perfiles JSON, con polling diferenciado,
-                reconexión automática y control de servo y ramas de la máquina.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>Python</span><span>PySide6</span><span>Modbus TCP</span><span>PLC</span><span>Industrial</span>
-                </div>
-                <a class="project-link" href="https://github.com/lrolomeli/mascara-brush-machine-foss" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:260ms">
-              <div class="project-topline">
-                <span class="project-number">05</span>
-                <span class="project-category">Plataforma inmobiliaria</span>
-              </div>
-              <h3>ROCASA</h3>
-              <p class="project-subtitle">Tres embudos, propiedades y leads en una sola red.</p>
-              <p class="project-text">
-                Plataforma inmobiliaria con embudos para comprador, vendedor y aliados,
-                matching de propiedades, RBAC, panel administrativo, almacenamiento de
-                imágenes y notificaciones de leads por Telegram.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>Next.js 16</span><span>React 19</span><span>PostgreSQL</span><span>Drizzle</span><span>better-auth</span>
-                </div>
-                <a class="project-link" href="https://github.com/lrolomeli/rocasa" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:320ms">
-              <div class="project-topline">
-                <span class="project-number">06</span>
-                <span class="project-category">Backend &amp; analítica</span>
-              </div>
-              <h3>QRP</h3>
-              <p class="project-subtitle">Redirección de códigos QR con métricas.</p>
-              <p class="project-text">
-                Backend en Go para códigos QR dinámicos: registra clics, user-agent y
-                fecha, redirige al destino configurado y muestra un dashboard HTML con
-                estadísticas.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>Go</span><span>HTTP</span><span>Analítica</span><span>Docker</span>
-                </div>
-                <a class="project-link" href="https://github.com/lrolomeli/qrp" target="_blank" rel="noopener noreferrer">
-                  GitHub
-                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="project-card reveal" style="--reveal-delay:380ms">
-              <div class="project-topline">
-                <span class="project-number">07</span>
-                <span class="project-category">Software industrial</span>
-              </div>
-              <h3>Plásticos Plasa de Guadalajara</h3>
-              <p class="project-subtitle">Intranet, accesos internos y señalización.</p>
-              <p class="project-text">
-                Herramientas internas para centralizar servicios de la empresa:
-                intranet con acceso restringido, punto único de entrada a sistemas y
-                manuales, y automatización de señalización con hojas de cálculo.
-              </p>
-              <div class="project-footer">
-                <div class="tag-row">
-                  <span>Nginx</span><span>Docker</span><span>HTML/CSS/JS</span><span>Automatización</span>
+                <h3>Plásticos Plasa de Guadalajara</h3>
+                <p class="project-subtitle">Intranet, accesos internos y señalización.</p>
+                <p class="project-text">
+                  Herramientas internas para centralizar servicios de la empresa:
+                  intranet con acceso restringido, punto único de entrada a sistemas y
+                  manuales, y automatización de señalización con hojas de cálculo.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row">
+                    <span>Nginx</span><span>Docker</span><span>HTML/CSS/JS</span><span>Automatización</span>
+                  </div>
                 </div>
               </div>
             </article>
@@ -414,6 +413,8 @@
               <h3>Más sistemas, hardware y experimentos.</h3>
             </div>
             <div class="other-projects">
+              <span>BlueLock Stats <small>Next.js · WebSockets</small></span>
+              <span>QRP <small>Go · analítica</small></span>
               <span>mini_RTOS <small>C</small></span>
               <span>EmbeddedServer <small>C++</small></span>
               <span>Ethernet-lwip-Speaker <small>C</small></span>

@@ -188,6 +188,25 @@ h1 {
   color: var(--dim);
 }
 
+.featured-work {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 0.73rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.featured-work span {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
 .primary-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
