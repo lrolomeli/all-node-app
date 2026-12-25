@@ -7,9 +7,9 @@ build y sin backend.
 ## Contexto
 
 - **Sitio principal** (`frontend/index.html`): página profesional de Luis R.
-  Lomeli, desarrollador de soluciones digitales en Aytencargo.
-- **Tarjeta digital** (`frontend/tarjeta/`): vista para presentarse desde el
-  celular; incluye vCard y QR a `luisrlp.com`.
+  Lomeli, fundador de Aytencargo. Presenta su trabajo y servicios para clientes.
+- **Tarjeta de presentación** (`frontend/tarjeta/`): vista para presentar tu
+trabajo desde el celular; incluye vCard y QR a `luisrlp.com`.
 - **Apps internas** (`frontend/apps/`): landing anterior con accesos a los
   servicios personales. Debe seguir funcionando, pero **no debe enlazarse desde
   el sitio principal** ni indexarse.
@@ -40,7 +40,7 @@ build y sin backend.
 ## Rutas
 
 - `/` — sitio profesional.
-- `/tarjeta/` — tarjeta digital.
+- `/tarjeta/` — tarjeta de presentación.
 - `/apps/` — hub interno de apps (oculto).
 
 ## Deploy

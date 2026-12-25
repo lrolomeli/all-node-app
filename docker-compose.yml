@@ -1,3 +1,5 @@
+name: luisrlp-landing
+
 services:
   frontend:
     build: ./frontend

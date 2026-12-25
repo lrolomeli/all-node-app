@@ -1,25 +1,26 @@
 # luisrlp.com
 
-Sitio personal y profesional de **Luis R. Lomeli**, desarrollador de soluciones
-digitales. Es una landing **estática en HTML/CSS/JS puro**, servida por Nginx:
-sin framework, sin build y sin backend.
+Sitio personal y profesional de **Luis R. Lomeli**, fundador de Aytencargo.
+Presenta su trabajo en soluciones digitales para negocios: plataformas web,
+automatización, IoT y software industrial. Es una landing **estática en
+HTML/CSS/JS puro**, servida por Nginx: sin framework, sin build y sin backend.
 
 - Sitio principal: `https://luisrlp.com/`
-- Tarjeta digital: `https://luisrlp.com/tarjeta/`
+- Tarjeta de presentación: `https://luisrlp.com/tarjeta/`
 - Hub interno de apps: `https://luisrlp.com/apps/` (sin enlaces públicos y con
   `noindex, nofollow`)
 
 ## Contenido
 
 - **Sitio principal (`frontend/index.html`)**
-  - Presentación profesional, enfoque de servicios y proyectos destacados.
+  - Presentación de trabajo, servicios y proyectos destacados para clientes.
   - Experiencia con Aytencargo, Plásticos Plasa de Guadalajara y Continental.
   - Proyectos: Aytencargo, Home Hub / Room Automation, BlueLock Stats,
     HMI Máquina Ma1, ROCASA, QRP y soluciones para Plásticos Plasa de Guadalajara.
   - Contacto: WhatsApp/teléfono `3328923965`, correo `lro.lomeli@gmail.com`.
 
-- **Tarjeta digital (`frontend/tarjeta/`)**
-  - Página para presentarse desde el celular.
+- **Tarjeta de presentación (`frontend/tarjeta/`)**
+  - Página para presentar tu trabajo desde el celular.
   - Botones de WhatsApp, teléfono, correo y descarga de contacto `.vcf`.
   - QR que abre `https://luisrlp.com`.
 
@@ -45,7 +46,7 @@ frontend/
     styles.css
     app.js
   tarjeta/
-    index.html            # tarjeta digital
+    index.html            # tarjeta de presentación
     styles.css
     luis-r-lomeli.vcf     # contacto descargable
     qr.svg                # QR a https://luisrlp.com
@@ -69,7 +70,7 @@ Abre `http://localhost:5173`.
 Pruebas rápidas de rutas:
 
 - `http://localhost:5173/` → sitio profesional
-- `http://localhost:5173/tarjeta/` → tarjeta digital
+- `http://localhost:5173/tarjeta/` → tarjeta de presentación
 - `http://localhost:5173/apps/` → hub interno de apps
 - `http://localhost:5173/robots.txt` → reglas de rastreo
 
