@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lomeli;Luis R.;;;
+FN:Luis R. Lomeli
+ORG:Aytencargo
+TITLE:Desarrollador de soluciones digitales
+TEL;TYPE=CELL,VOICE:+523328923965
+EMAIL;TYPE=INTERNET:lro.lomeli@gmail.com
+URL:https://luisrlp.com
+NOTE:Plataformas web, automatizacion, IoT y software industrial.
+END:VCARD

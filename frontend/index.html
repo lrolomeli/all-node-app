@@ -3,451 +3,529 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0a12" />
-    <title>Luis RLP</title>
+    <meta name="theme-color" content="#0b1110" />
+    <title>Luis R. Lomeli — Desarrollador de soluciones digitales</title>
+    <meta
+      name="description"
+      content="Luis R. Lomeli — desarrollador de soluciones digitales. Plataformas web, automatización, IoT, sistemas en tiempo real y software industrial para negocios."
+    />
+    <meta name="author" content="Luis R. Lomeli" />
+    <link rel="canonical" href="https://luisrlp.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:url" content="https://luisrlp.com/" />
+    <meta property="og:title" content="Luis R. Lomeli — Desarrollador de soluciones digitales" />
+    <meta
+      property="og:description"
+      content="Software a medida, plataformas web, automatización, IoT y sistemas conectados a la operación real."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=4" />
-    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="./styles.css?v=1" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
   </head>
   <body>
-    <header class="nav">
-      <div class="nav-inner">
-        <a class="nav-brand" href="#top">Luis <span>RLP</span></a>
-        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path></svg>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Luis R. Lomeli, inicio">
+          <span class="brand-mark" aria-hidden="true">LR</span>
+          <span class="brand-copy">
+            <strong>Luis R. Lomeli</strong>
+            <small>Soluciones digitales</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
         </button>
-        <nav class="nav-links" id="nav-links" aria-label="Secciones">
-          <a class="nav-link" href="#room-automation">Room</a>
-          <a class="nav-link" href="#movies">Movies</a>
-          <a class="nav-link" href="#photos">Photos</a>
-          <a class="nav-link" href="#fut">Fut</a>
-          <a class="nav-link" href="#fitness">Fitness</a>
-          <!-- <a class="nav-link" href="#mantenimientos">Mantenimientos</a>
-          <a class="nav-link" href="#cv">CV</a> -->
-          <a class="nav-link" href="#cessna">Cessna</a>
-          <a class="nav-link" href="#files">Files</a>
-          <a class="nav-link" href="#accesos">Accesos</a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a class="nav-link" href="#enfoque">Enfoque</a>
+          <a class="nav-link" href="#proyectos">Proyectos</a>
+          <a class="nav-link" href="#experiencia">Experiencia</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
+          <a class="nav-link nav-link--card" href="/tarjeta/">Tarjeta digital</a>
+          <a class="nav-cta" href="https://wa.me/523328923965?text=Hola%20Luis%2C%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer">
+            Hablemos
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
         </nav>
       </div>
     </header>
 
-    <main>
-      <section class="hero" id="top">
-        <div class="bg-glow bg-glow-1"></div>
-        <div class="bg-glow bg-glow-2"></div>
-        <div class="hero-inner reveal">
-          <span class="hero-eyebrow">luisrlp.com</span>
-          <h1>Servicios y proyectos</h1>
-          <p>Un punto de acceso a todo lo que estoy construyendo.</p>
-          <div class="hero-actions">
-            <a class="hero-pill" style="--accent:#7c5cff" href="https://ra.luisrlp.com" target="_blank" rel="noopener noreferrer">Room Automation</a>
-            <a class="hero-pill" style="--accent:#f5576c" href="https://movies.luisrlp.com" target="_blank" rel="noopener noreferrer">Movies</a>
-            <a class="hero-pill" style="--accent:#14b8a6" href="https://photos.luisrlp.com" target="_blank" rel="noopener noreferrer">Photos</a>
-            <a class="hero-pill" style="--accent:#22c55e" href="https://fut.luisrlp.com" target="_blank" rel="noopener noreferrer">Fut</a>
-            <a class="hero-pill" style="--accent:#ec4899" href="https://fit.luisrlp.com" target="_blank" rel="noopener noreferrer">Fitness</a>
-            <!-- <a class="hero-pill" style="--accent:#f59e0b" href="https://docs.google.com/" target="_blank" rel="noopener noreferrer">Mantenimientos</a>
-            <a class="hero-pill" style="--accent:#3b9dff" href="https://cv.luisrlp.com" target="_blank" rel="noopener noreferrer">CV</a> -->
-            <a class="hero-pill" style="--accent:#06b6d4" href="https://cessna.luisrlp.com" target="_blank" rel="noopener noreferrer">Cessna</a>
-            <a class="hero-pill" style="--accent:#f59e0b" href="https://files.luisrlp.com" target="_blank" rel="noopener noreferrer">Files</a>
-          </div>
-        </div>
-        <a class="scroll-cue" href="#room-automation">
-          Desliza
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
-        </a>
-      </section>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
 
-      <section class="app-section" id="room-automation" style="--accent:#7c5cff">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">01 — Clima</span>
-            <h2 class="app-name">Room Automation</h2>
-            <p class="app-text">Monitor de temperatura y humedad, control IR y automatización del aire acondicionado.</p>
-            <a class="app-link" href="https://ra.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Room Automation
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Desarrollador de soluciones digitales · Guadalajara, MX</p>
+            <h1 id="hero-title">Software que resuelve <em>operación real.</em></h1>
+            <p class="hero-lede">
+              Soy Luis R. Lomeli. Diseño y construyo plataformas web, automatizaciones
+              y sistemas conectados al hardware para negocios e industria.
+            </p>
 
-      <section class="app-section app-section--rev" id="movies" style="--accent:#f5576c">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M7 3v18"></path><path d="M3 7.5h4"></path><path d="M3 12h18"></path><path d="M3 16.5h4"></path><path d="M17 3v18"></path><path d="M17 7.5h4"></path><path d="M17 16.5h4"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">02 — Streaming</span>
-            <h2 class="app-name">Movies</h2>
-            <p class="app-text">Catálogo y streaming personal de películas.</p>
-            <a class="app-link" href="https://movies.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Movies
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="app-section" id="photos" style="--accent:#14b8a6">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">03 — Fotos</span>
-            <h2 class="app-name">Photos</h2>
-            <p class="app-text">Galería y álbumes de fotos.</p>
-            <a class="app-link" href="https://photos.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Photos
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="app-section app-section--rev" id="fut" style="--accent:#22c55e">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">04 — Deportes</span>
-            <h2 class="app-name">Fut</h2>
-            <p class="app-text">Resultados y seguimiento de fútbol.</p>
-            <a class="app-link" href="https://fut.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Fut
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="app-section" id="fitness" style="--accent:#ec4899">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"></path><path d="m21 21-1-1"></path><path d="m3 3 1 1"></path><path d="m18 22 4-4"></path><path d="m2 6 4-4"></path><path d="m3 10 7-7"></path><path d="m14 21 7-7"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">05 — Fitness</span>
-            <h2 class="app-name">Fitness</h2>
-            <p class="app-text">Seguimiento de entrenamientos y progreso personal.</p>
-            <a class="app-link" href="https://fit.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Fitness
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!--
-      <section class="app-section" id="mantenimientos" style="--accent:#f59e0b">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">05 — Documentos</span>
-            <h2 class="app-name">Mantenimientos</h2>
-            <p class="app-text">Documento en la nube con el historial de mantenimientos.</p>
-            <a class="app-link" href="https://docs.google.com/" target="_blank" rel="noopener noreferrer">
-              Abrir documento
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="app-section app-section--rev" id="cv" style="--accent:#3b9dff">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">06 — Perfil</span>
-            <h2 class="app-name">CV / Portafolio</h2>
-            <p class="app-text">Currículum y proyectos.</p>
-            <a class="app-link" href="https://cv.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir CV
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-      -->
-
-      <section class="app-section app-section--rev" id="cessna" style="--accent:#06b6d4">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">06 — Aviación</span>
-            <h2 class="app-name">Cessna</h2>
-            <p class="app-text">Panel y herramientas para la aviación.</p>
-            <a class="app-link" href="https://cessna.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Cessna
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="app-section" id="files" style="--accent:#f59e0b">
-        <div class="app-inner">
-          <div class="app-visual reveal" aria-hidden="true">
-            <span class="app-visual-blob"></span>
-            <span class="app-visual-ring"></span>
-            <svg class="app-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
-          </div>
-          <div class="app-copy reveal">
-            <span class="app-kicker">07 — Archivos</span>
-            <h2 class="app-name">Files</h2>
-            <p class="app-text">Almacenamiento y gestor de archivos personales.</p>
-            <a class="app-link" href="https://files.luisrlp.com" target="_blank" rel="noopener noreferrer">
-              Abrir Files
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="accesos">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">Accesos</span>
-          <h2 class="section-title">Todos los servicios</h2>
-          <p class="section-sub">El flujo completo, en movimiento.</p>
-        </div>
-
-        <div class="marquee" role="region" aria-label="Accesos rápidos a servicios">
-          <div class="marquee-track">
-            <div class="marquee-group">
-              <a class="service-card" href="https://ra.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#7c5cff">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Room Automation</span>
-                  <span class="service-desc">Monitor de temperatura y humedad, control IR y automatización del aire acondicionado.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/523328923965?text=Hola%20Luis%2C%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer">
+                Hablemos por WhatsApp
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
               </a>
-
-              <a class="service-card" href="https://movies.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#f5576c">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M7 3v18"></path><path d="M3 7.5h4"></path><path d="M3 12h18"></path><path d="M3 16.5h4"></path><path d="M17 3v18"></path><path d="M17 7.5h4"></path><path d="M17 16.5h4"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Movies</span>
-                  <span class="service-desc">Catálogo y streaming personal de películas.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <a class="service-card" href="https://photos.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#14b8a6">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Photos</span>
-                  <span class="service-desc">Galería y álbumes de fotos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <a class="service-card" href="https://fut.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#22c55e">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Fut</span>
-                  <span class="service-desc">Resultados y seguimiento de fútbol.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <a class="service-card" href="https://fit.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#ec4899">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"></path><path d="m21 21-1-1"></path><path d="m3 3 1 1"></path><path d="m18 22 4-4"></path><path d="m2 6 4-4"></path><path d="m3 10 7-7"></path><path d="m14 21 7-7"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Fitness</span>
-                  <span class="service-desc">Seguimiento de entrenamientos y progreso personal.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <!--
-              <a class="service-card" href="https://docs.google.com/" target="_blank" rel="noopener noreferrer" style="--accent:#f59e0b">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Mantenimientos</span>
-                  <span class="service-desc">Documento en la nube con el historial de mantenimientos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <a class="service-card" href="https://cv.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#3b9dff">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">CV / Portafolio</span>
-                  <span class="service-desc">Currículum y proyectos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-              -->
-
-              <a class="service-card" href="https://cessna.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#06b6d4">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Cessna</span>
-                  <span class="service-desc">Panel y herramientas para la aviación.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-
-              <a class="service-card" href="https://files.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#f59e0b">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Files</span>
-                  <span class="service-desc">Almacenamiento y gestor de archivos personales.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              <a class="btn btn-ghost" href="#proyectos">
+                Ver proyectos
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
               </a>
             </div>
 
-            <div class="marquee-group" aria-hidden="true">
-              <a class="service-card" tabindex="-1" href="https://ra.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#7c5cff">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Room Automation</span>
-                  <span class="service-desc">Monitor de temperatura y humedad, control IR y automatización del aire acondicionado.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+            <dl class="hero-facts" aria-label="Datos de contacto">
+              <div>
+                <dt>Teléfono</dt>
+                <dd><a href="tel:+523328923965">332 892 3965</a></dd>
+              </div>
+              <div>
+                <dt>Correo</dt>
+                <dd><a href="mailto:lro.lomeli@gmail.com">lro.lomeli@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Empresa</dt>
+                <dd><a href="https://aytencargo.com" target="_blank" rel="noopener noreferrer">Aytencargo</a></dd>
+              </div>
+            </dl>
+          </div>
 
-              <a class="service-card" tabindex="-1" href="https://movies.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#f5576c">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M7 3v18"></path><path d="M3 7.5h4"></path><path d="M3 12h18"></path><path d="M3 16.5h4"></path><path d="M17 3v18"></path><path d="M17 7.5h4"></path><path d="M17 16.5h4"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Movies</span>
-                  <span class="service-desc">Catálogo y streaming personal de películas.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+          <div class="hero-visual reveal" style="--reveal-delay:120ms" aria-label="Diagrama de capas de una solución digital">
+            <div class="system-card">
+              <div class="system-head">
+                <span class="system-status"><span class="status-dot" aria-hidden="true"></span> sistema_en_operación</span>
+                <span class="mono">01—03</span>
+              </div>
 
-              <a class="service-card" tabindex="-1" href="https://photos.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#14b8a6">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Photos</span>
-                  <span class="service-desc">Galería y álbumes de fotos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+              <div class="system-flow">
+                <div class="flow-node">
+                  <span class="node-tag">01 · Interfaz</span>
+                  <strong>Web · PWA · Panel</strong>
+                  <small>Una experiencia clara para clientes, operación y equipo.</small>
+                </div>
+                <div class="flow-line" aria-hidden="true"></div>
+                <div class="flow-node">
+                  <span class="node-tag">02 · Lógica &amp; datos</span>
+                  <strong>API · tiempo real · integraciones</strong>
+                  <small>Reglas del negocio, eventos, usuarios y procesos conectados.</small>
+                </div>
+                <div class="flow-line" aria-hidden="true"></div>
+                <div class="flow-node flow-node--accent">
+                  <span class="node-tag">03 · Mundo físico</span>
+                  <strong>IoT · PLC · sensores</strong>
+                  <small>Software que dialoga con máquinas, dispositivos y entorno.</small>
+                </div>
+              </div>
 
-              <a class="service-card" tabindex="-1" href="https://fut.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#22c55e">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Fut</span>
-                  <span class="service-desc">Resultados y seguimiento de fútbol.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+              <div class="system-foot" aria-hidden="true">
+                <span>web</span>
+                <span>automatización</span>
+                <span>hardware</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-              <a class="service-card" tabindex="-1" href="https://fit.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#ec4899">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"></path><path d="m21 21-1-1"></path><path d="m3 3 1 1"></path><path d="m18 22 4-4"></path><path d="m2 6 4-4"></path><path d="m3 10 7-7"></path><path d="m14 21 7-7"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Fitness</span>
-                  <span class="service-desc">Seguimiento de entrenamientos y progreso personal.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+      <section class="company-strip" aria-label="Experiencia con empresas">
+        <div class="container strip-inner reveal">
+          <span class="strip-label">Experiencia aplicada con</span>
+          <div class="strip-names">
+            <span>Aytencargo</span>
+            <span>Plásticos Plasa de Guadalajara</span>
+            <span>Continental</span>
+          </div>
+        </div>
+      </section>
 
-              <!--
-              <a class="service-card" tabindex="-1" href="https://docs.google.com/" target="_blank" rel="noopener noreferrer" style="--accent:#f59e0b">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Mantenimientos</span>
-                  <span class="service-desc">Documento en la nube con el historial de mantenimientos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+      <section class="section" id="enfoque" aria-labelledby="enfoque-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Enfoque</p>
+            <h2 id="enfoque-title">De la operación al sistema que la hace más simple.</h2>
+            <p class="section-lede">
+              No empiezo por la tecnología: empiezo por entender qué proceso se quiere
+              resolver y después elijo las piezas que realmente lo hacen funcionar.
+            </p>
+          </div>
 
-              <a class="service-card" tabindex="-1" href="https://cv.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#3b9dff">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">CV / Portafolio</span>
-                  <span class="service-desc">Currículum y proyectos.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
-              -->
+          <div class="services-grid">
+            <article class="service-card reveal" style="--reveal-delay:60ms">
+              <span class="service-index">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M12 18v3"></path><path d="m8 9 3 2-3 2"></path><path d="M13 13h3"></path></svg>
+              </div>
+              <h3>Plataformas web y apps internas</h3>
+              <p>Paneles, portales, catálogos y herramientas que ordenan la operación diaria de un negocio.</p>
+            </article>
 
-              <a class="service-card" tabindex="-1" href="https://cessna.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#06b6d4">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Cessna</span>
-                  <span class="service-desc">Panel y herramientas para la aviación.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+            <article class="service-card reveal" style="--reveal-delay:120ms">
+              <span class="service-index">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"></path><path d="M4 17h16"></path><path d="M8 4v6"></path><path d="M16 14v6"></path><circle cx="8" cy="7" r="2"></circle><circle cx="16" cy="17" r="2"></circle></svg>
+              </div>
+              <h3>Automatización e IoT</h3>
+              <p>Sensores, relés, ESP32, MQTT y reglas que conectan el software con lo que pasa en el mundo físico.</p>
+            </article>
 
-              <a class="service-card" tabindex="-1" href="https://files.luisrlp.com" target="_blank" rel="noopener noreferrer" style="--accent:#f59e0b">
-                <span class="service-icon" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
-                </span>
-                <span class="service-body">
-                  <span class="service-title">Files</span>
-                  <span class="service-desc">Almacenamiento y gestor de archivos personales.</span>
-                </span>
-                <svg class="service-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
-              </a>
+            <article class="service-card reveal" style="--reveal-delay:180ms">
+              <span class="service-index">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"></path><path d="M12 7v5l3 2"></path><path d="M16 3h5v5"></path></svg>
+              </div>
+              <h3>Sistemas en tiempo real</h3>
+              <p>WebSockets, eventos y estados compartidos al instante para equipos que operan desde varios dispositivos.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay:240ms">
+              <span class="service-index">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5 12 4l8 3.5v9L12 20l-8-3.5v-9Z"></path><path d="M4 7.5 12 11l8-3.5"></path><path d="M12 11v9"></path></svg>
+              </div>
+              <h3>Software industrial e integración</h3>
+              <p>HMI, PLC, Modbus TCP y puentes entre sistemas modernos y equipos que no se detienen.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--projects" id="proyectos" aria-labelledby="proyectos-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Proyectos</p>
+            <h2 id="proyectos-title">Sistemas construidos para problemas concretos.</h2>
+            <p class="section-lede">
+              Una muestra de productos, herramientas internas y desarrollos de
+              automatización e industria.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card project-card--featured reveal">
+              <div class="project-featured-copy">
+                <div class="project-topline">
+                  <span class="project-number">01</span>
+                  <span class="project-category">Plataforma multi-app</span>
+                </div>
+                <h3>Aytencargo</h3>
+                <p class="project-subtitle">Una cuenta y un negocio para operar varias soluciones digitales.</p>
+                <p class="project-text">
+                  Plataforma modular con identidad centralizada para negocios. Integra
+                  Wallet, Catálogo maestro de productos, Store con Delivery y Restaurante
+                  con menú en mesa por QR. Cada negocio activa sus apps, invita a su
+                  equipo y opera desde un mismo lugar.
+                </p>
+                <ul class="project-points">
+                  <li>SSO con Keycloak y contexto de permisos por negocio.</li>
+                  <li>Catálogo compartido con precios, stock y operación independientes por app.</li>
+                  <li>Pedidos, inventario local, repartidores y pedidos por mesa con seguimiento.</li>
+                </ul>
+                <div class="project-footer">
+                  <div class="tag-row">
+                    <span>TypeScript</span><span>Fastify</span><span>PostgreSQL</span><span>React</span><span>Keycloak</span><span>Docker</span>
+                  </div>
+                  <a class="project-link" href="https://aytencargo.com" target="_blank" rel="noopener noreferrer">
+                    Ver Aytencargo
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-featured-panel" aria-hidden="true">
+                <div class="mini-app-stack">
+                  <span class="mini-app mini-app--wallet">Wallet</span>
+                  <span class="mini-app mini-app--catalog">Catálogo</span>
+                  <span class="mini-app mini-app--store">Store + Delivery</span>
+                  <span class="mini-app mini-app--rest">Restaurante</span>
+                </div>
+                <div class="mini-account">
+                  <span class="mini-avatar">LR</span>
+                  <div>
+                    <strong>Un negocio</strong>
+                    <small>Acceso centralizado</small>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:80ms">
+              <div class="project-topline">
+                <span class="project-number">02</span>
+                <span class="project-category">IoT residencial</span>
+              </div>
+              <h3>Home Hub / Room Automation</h3>
+              <p class="project-subtitle">Domótica conectada de punta a punta.</p>
+              <p class="project-text">
+                Hub unificado para controlar clima, relés Zigbee y sensores desde una PWA.
+                El sistema integra hardware ESP32, MQTT, Zigbee2MQTT, API en tiempo real y
+                automatizaciones configurables.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>ESP32</span><span>MQTT</span><span>Zigbee2MQTT</span><span>Express</span><span>React</span><span>WebSockets</span>
+                </div>
+                <a class="project-link" href="https://github.com/lrolomeli/room-automation" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:140ms">
+              <div class="project-topline">
+                <span class="project-number">03</span>
+                <span class="project-category">Deportes en tiempo real</span>
+              </div>
+              <h3>BlueLock Stats</h3>
+              <p class="project-subtitle">Estadísticas de fútbol 7, compartidas al instante.</p>
+              <p class="project-text">
+                Aplicación mobile-first para registrar y evaluar partidos desde la cancha.
+                Varias personas editan las mismas estadísticas por WebSocket, con
+                formación, historial, gráficas y comparativas por jugador.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>Next.js</span><span>TypeScript</span><span>Socket.io</span><span>PostgreSQL</span><span>Prisma</span>
+                </div>
+                <a class="project-link" href="https://github.com/lrolomeli/futbol-stats" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:200ms">
+              <div class="project-topline">
+                <span class="project-number">04</span>
+                <span class="project-category">HMI industrial</span>
+              </div>
+              <h3>HMI Máquina Ma1</h3>
+              <p class="project-subtitle">Interfaz industrial PLC-agnóstica para una cepilladora.</p>
+              <p class="project-text">
+                HMI en Python y PySide6 que se comunica por Modbus TCP con un PLC Kinco.
+                El mapeo de variables vive en perfiles JSON, con polling diferenciado,
+                reconexión automática y control de servo y ramas de la máquina.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>Python</span><span>PySide6</span><span>Modbus TCP</span><span>PLC</span><span>Industrial</span>
+                </div>
+                <a class="project-link" href="https://github.com/lrolomeli/mascara-brush-machine-foss" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:260ms">
+              <div class="project-topline">
+                <span class="project-number">05</span>
+                <span class="project-category">Plataforma inmobiliaria</span>
+              </div>
+              <h3>ROCASA</h3>
+              <p class="project-subtitle">Tres embudos, propiedades y leads en una sola red.</p>
+              <p class="project-text">
+                Plataforma inmobiliaria con embudos para comprador, vendedor y aliados,
+                matching de propiedades, RBAC, panel administrativo, almacenamiento de
+                imágenes y notificaciones de leads por Telegram.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>Next.js 16</span><span>React 19</span><span>PostgreSQL</span><span>Drizzle</span><span>better-auth</span>
+                </div>
+                <a class="project-link" href="https://github.com/lrolomeli/rocasa" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:320ms">
+              <div class="project-topline">
+                <span class="project-number">06</span>
+                <span class="project-category">Backend &amp; analítica</span>
+              </div>
+              <h3>QRP</h3>
+              <p class="project-subtitle">Redirección de códigos QR con métricas.</p>
+              <p class="project-text">
+                Backend en Go para códigos QR dinámicos: registra clics, user-agent y
+                fecha, redirige al destino configurado y muestra un dashboard HTML con
+                estadísticas.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>Go</span><span>HTTP</span><span>Analítica</span><span>Docker</span>
+                </div>
+                <a class="project-link" href="https://github.com/lrolomeli/qrp" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                  <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" style="--reveal-delay:380ms">
+              <div class="project-topline">
+                <span class="project-number">07</span>
+                <span class="project-category">Software industrial</span>
+              </div>
+              <h3>Plásticos Plasa de Guadalajara</h3>
+              <p class="project-subtitle">Intranet, accesos internos y señalización.</p>
+              <p class="project-text">
+                Herramientas internas para centralizar servicios de la empresa:
+                intranet con acceso restringido, punto único de entrada a sistemas y
+                manuales, y automatización de señalización con hojas de cálculo.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span>Nginx</span><span>Docker</span><span>HTML/CSS/JS</span><span>Automatización</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="more-projects reveal">
+            <div>
+              <p class="eyebrow">También en el radar</p>
+              <h3>Más sistemas, hardware y experimentos.</h3>
+            </div>
+            <div class="other-projects">
+              <span>mini_RTOS <small>C</small></span>
+              <span>EmbeddedServer <small>C++</small></span>
+              <span>Ethernet-lwip-Speaker <small>C</small></span>
+              <span>Raspberry Pi Pico Projects <small>C</small></span>
+              <span>FallDetector <small>C</small></span>
+              <span>Exoesqueleto de mano <small>C</small></span>
+              <span>CustomUI Android Launcher <small>Kotlin</small></span>
+              <span>Inventory LRLP <small>Python</small></span>
+              <span>AnomalyDetection <small>C</small></span>
+              <span>Programas en C <small>C</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--experience" id="experiencia" aria-labelledby="experiencia-title">
+        <div class="container experience-grid">
+          <div class="experience-copy reveal">
+            <p class="eyebrow">Experiencia</p>
+            <h2 id="experiencia-title">Software para empresas que necesitan operar mejor.</h2>
+            <p class="section-lede">
+              He desarrollado soluciones para Aytencargo, Plásticos Plasa de Guadalajara
+              y Continental, desde plataformas web hasta herramientas de piso de planta.
+            </p>
+            <ul class="experience-points">
+              <li>
+                <span>01</span>
+                <div>
+                  <strong>Negocios y producto</strong>
+                  <p>Plataformas multi-tenant, comercio en línea, catálogos, lealtad y operación por mesa.</p>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <strong>Industria y automatización</strong>
+                  <p>HMI, PLC, Modbus TCP, adquisición de datos y herramientas internas para operación.</p>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <strong>Web, mobile y tiempo real</strong>
+                  <p>PWA, paneles, aplicaciones en cancha, WebSockets y experiencias rápidas en el celular.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="workflow-card reveal" style="--reveal-delay:120ms">
+            <p class="eyebrow">Cómo trabajo</p>
+            <ol class="workflow-list">
+              <li>
+                <span>Entender</span>
+                <p>Escucho la operación, detecto el cuello de botella y aterrizo el alcance.</p>
+              </li>
+              <li>
+                <span>Diseñar</span>
+                <p>Defino arquitectura, flujos y prioridades antes de escribir código.</p>
+              </li>
+              <li>
+                <span>Construir</span>
+                <p>Entrego por partes funcionales, probadas y listas para usarse.</p>
+              </li>
+              <li>
+                <span>Desplegar</span>
+                <p>Pongo el sistema en producción con Docker, respaldo y una operación mantenible.</p>
+              </li>
+            </ol>
+            <div class="workflow-stack" aria-label="Tecnologías">
+              <span>TypeScript</span><span>Node.js</span><span>React</span><span>Astro</span><span>Python</span><span>Go</span><span>C / C++</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto" aria-labelledby="contacto-title">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-copy">
+              <p class="eyebrow">Contacto</p>
+              <h2 id="contacto-title">¿Tienes un proceso que mejorar o una idea que construir?</h2>
+              <p>
+                Cuéntame qué necesitas resolver. Te respondo directamente por WhatsApp
+                o correo para platicar del alcance y siguientes pasos.
+              </p>
+              <div class="contact-actions">
+                <a class="btn btn-primary" href="https://wa.me/523328923965?text=Hola%20Luis%2C%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer">
+                  Escribir por WhatsApp
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+                <a class="btn btn-ghost" href="mailto:lro.lomeli@gmail.com">Enviar correo</a>
+              </div>
+            </div>
+
+            <div class="contact-details">
+              <div>
+                <span class="contact-label">WhatsApp / teléfono</span>
+                <a href="https://wa.me/523328923965" target="_blank" rel="noopener noreferrer">332 892 3965</a>
+              </div>
+              <div>
+                <span class="contact-label">Correo</span>
+                <a href="mailto:lro.lomeli@gmail.com">lro.lomeli@gmail.com</a>
+              </div>
+              <div>
+                <span class="contact-label">Empresa</span>
+                <a href="https://aytencargo.com" target="_blank" rel="noopener noreferrer">Aytencargo</a>
+              </div>
+              <div>
+                <span class="contact-label">Para presentarme</span>
+                <a href="/tarjeta/">Abrir tarjeta digital →</a>
+              </div>
             </div>
           </div>
         </div>
@@ -455,9 +533,31 @@
     </main>
 
     <footer class="site-footer">
-      © <span id="year">2026</span> Luis RLP
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand--footer" href="#top" aria-label="Luis R. Lomeli, inicio">
+            <span class="brand-mark" aria-hidden="true">LR</span>
+            <span class="brand-copy">
+              <strong>Luis R. Lomeli</strong>
+              <small>Desarrollador de soluciones digitales</small>
+            </span>
+          </a>
+          <p class="footer-note">Plataformas web, automatización, IoT y software industrial.</p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces de contacto">
+          <a href="https://wa.me/523328923965" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="mailto:lro.lomeli@gmail.com">Correo</a>
+          <a href="https://github.com/lrolomeli" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://aytencargo.com" target="_blank" rel="noopener noreferrer">Aytencargo</a>
+          <a href="/tarjeta/">Tarjeta digital</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year">2026</span> Luis R. Lomeli</span>
+        <span class="mono">luisrlp.com</span>
+      </div>
     </footer>
 
-    <script src="./app.js?v=4" defer></script>
+    <script src="./app.js?v=1" defer></script>
   </body>
 </html>

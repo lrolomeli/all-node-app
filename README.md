@@ -1,36 +1,60 @@
-# luisrlp-web
+# luisrlp.com
 
-Página web personal que enlaza a los distintos servicios y proyectos. Es una
-landing **estática en HTML/CSS/JS puro**, servida por Nginx: sin framework, sin
-build y sin backend.
+Sitio personal y profesional de **Luis R. Lomeli**, desarrollador de soluciones
+digitales. Es una landing **estática en HTML/CSS/JS puro**, servida por Nginx:
+sin framework, sin build y sin backend.
 
-## Servicios
+- Sitio principal: `https://luisrlp.com/`
+- Tarjeta digital: `https://luisrlp.com/tarjeta/`
+- Hub interno de apps: `https://luisrlp.com/apps/` (sin enlaces públicos y con
+  `noindex, nofollow`)
 
-Los enlaces están en [`frontend/index.html`](frontend/index.html). Cada tarjeta
-es un `<a class="service-card" href="...">` con su icono SVG inline.
+## Contenido
 
-- **Room Automation** — `https://ra.luisrlp.com`
-- **Movies** — `https://movies.luisrlp.com`
-- **Photos** — `https://photos.luisrlp.com`
-- **Fut** — `https://fut.luisrlp.com`
-- **Mantenimientos** — documento en la nube
-- **CV / Portafolio** — `https://cv.luisrlp.com`
+- **Sitio principal (`frontend/index.html`)**
+  - Presentación profesional, enfoque de servicios y proyectos destacados.
+  - Experiencia con Aytencargo, Plásticos Plasa de Guadalajara y Continental.
+  - Proyectos: Aytencargo, Home Hub / Room Automation, BlueLock Stats,
+    HMI Máquina Ma1, ROCASA, QRP y soluciones para Plásticos Plasa de Guadalajara.
+  - Contacto: WhatsApp/teléfono `3328923965`, correo `lro.lomeli@gmail.com`.
+
+- **Tarjeta digital (`frontend/tarjeta/`)**
+  - Página para presentarse desde el celular.
+  - Botones de WhatsApp, teléfono, correo y descarga de contacto `.vcf`.
+  - QR que abre `https://luisrlp.com`.
+
+- **Apps internas (`frontend/apps/`)**
+  - Se conserva la landing anterior con los accesos a Room Automation, Movies,
+    Photos, Fut, Fitness, Cessna y Files.
+  - No está enlazada desde el sitio principal.
+  - `nginx.conf` agrega `X-Robots-Tag: noindex, nofollow` y `robots.txt` tiene
+    `Disallow: /apps`.
 
 ## Estructura
 
-```
-frontend/               # Landing estática (única cosa que se despliega)
-  index.html            # ← edita aquí los enlaces/servicios y textos
-  styles.css            # Estilos (tema oscuro, secciones zig-zag, arte CSS, carrusel, reveal)
-  app.js                # JS vanilla: reveal on scroll, nav activo, año
+```text
+frontend/
+  index.html              # sitio profesional
+  styles.css              # estilos del sitio
+  app.js                  # menú móvil, reveal y nav activo
+  robots.txt              # bloquea indexación de /apps
   nginx.conf
-  Dockerfile            # Nginx + copia de archivos (sin build)
-docker-compose.yml      # Solo la landing
+  Dockerfile
+  apps/                   # landing interna anterior
+    index.html
+    styles.css
+    app.js
+  tarjeta/
+    index.html            # tarjeta digital
+    styles.css
+    luis-r-lomeli.vcf     # contacto descargable
+    qr.svg                # QR a https://luisrlp.com
+docker-compose.yml        # landing en http://localhost:3000
 ```
 
 > **Caché:** el HTML se sirve con `no-cache`, y CSS/JS con caché larga. Al editar
-> `styles.css` o `app.js`, sube el `?v=` en las etiquetas `<link>`/`<script>` de
-> `index.html` (p. ej. `?v=4`) para forzar la recarga.
+> `styles.css` o `app.js`, sube el `?v=` en las etiquetas `<link>`/`<script>` del
+> HTML correspondiente.
 
 ## Desarrollo
 
@@ -42,6 +66,13 @@ npm run dev            # python3 -m http.server 5173 --directory frontend
 
 Abre `http://localhost:5173`.
 
+Pruebas rápidas de rutas:
+
+- `http://localhost:5173/` → sitio profesional
+- `http://localhost:5173/tarjeta/` → tarjeta digital
+- `http://localhost:5173/apps/` → hub interno de apps
+- `http://localhost:5173/robots.txt` → reglas de rastreo
+
 ## Deploy (Docker)
 
 ```bash
@@ -49,3 +80,9 @@ docker compose up -d --build
 ```
 
 Sirve la landing en `http://localhost:3000`.
+
+Si despliegas desde el VPS:
+
+```bash
+./deploy.sh
+```
